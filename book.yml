@@ -1,0 +1,20 @@
+slug: ayn-al-hayat
+source_id: 15653
+source_key: "15653-fa-ainol-hayat-koli"
+title:
+  original: "عين الحيات"
+  en: "Ayn al-Hayat"
+author:
+  original: "محمدباقر بن محمدتقی علامه مجلسی"
+language: "fa"
+volume_count: 1
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
